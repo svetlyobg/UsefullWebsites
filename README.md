@@ -1,4 +1,4 @@
-![GitHub all releases](https://img.shields.io/github/downloads/svetlyobg/UsefullWebsites/total?logo=GitHub&style=flat-square)
+![License](https://img.shields.io/github/license/svetlyobg/UsefullWebsites)
 ![GitHub repo size](https://img.shields.io/github/repo-size/svetlyobg/UsefullWebsites)
 ![GitHub top language](https://img.shields.io/github/languages/top/svetlyobg/UsefullWebsites)
 ![GitHub language count](https://img.shields.io/github/languages/count/svetlyobg/UsefullWebsites)
@@ -8,12 +8,25 @@
 
 # UsefullWebsites
 
+[Български](#български) · [English](#english)
+
+## English
+
+A handpicked collection of useful websites and quick how-tos for sysadmins, IT support and security work: DNS, e-mail, SSL, network and port checks, malware and ransomware help, cyber-threat maps and more. Jump to a topic below.
+
+## Български
+
+Ръчно подбрана колекция от полезни сайтове и кратки инструкции за системни администратори, IT поддръжка и сигурност: DNS, имейл, SSL, мрежови проверки и портове, помощ при зловреден софтуер и ransomware, карти на кибер заплахите и други. Темите са изброени по-долу (на английски).
+
+# Links
+
+
 ## Check DNS records
 [mxtoolbox](https://mxtoolbox.com/)
 
 [https://intodns.com/](https://intodns.com/)
 
-[https://dnschecker.org/)(https://dnschecker.org/)
+[https://dnschecker.org/](https://dnschecker.org/)
 
 [toolbox.googleapps.com](https://toolbox.googleapps.com/apps/checkmx/)
 
