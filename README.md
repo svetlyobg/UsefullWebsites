@@ -626,6 +626,9 @@ Find alternative and similar software programs
 ## Webmii
 [People Search Engine](https://webmii.com/)
 
+## UserSearch
+[Username, email and phone research](https://usersearch.com/) with public and premium data sources integrated in one platform. Some username searches need no account; full access requires an account and premium data is paid.
+
 ## PeekYou
 [People Search](https://www.peekyou.com/)
 
