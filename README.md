@@ -705,6 +705,10 @@ Build a website in 30 seconds with AI.
 AI-powered Video Repurposing
 [https://www.opus.pro/](https://www.opus.pro/)
 
+## SpokesX
+AI spokesperson video workspace with reusable virtual actors, plus 11 free no-login browser calculators and WebVTT/SRT caption checkers at /tools (AI video rendering requires a paid plan).
+[https://www.spokesx.com/](https://www.spokesx.com/)
+
 ## ChatGPT Writer - !Chrome Extention!
 Write mail, messages with AI
 [https://chromewebstore.google.com/detail/chatgpt-writer-write-mail/pdnenlnelpdomajfejgapbdpmjkfpjkp](https://chromewebstore.google.com/detail/chatgpt-writer-write-mail/pdnenlnelpdomajfejgapbdpmjkfpjkp)
