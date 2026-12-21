@@ -709,6 +709,10 @@ AI-powered Video Repurposing
 AI spokesperson video workspace with reusable virtual actors, plus 11 free no-login browser calculators and WebVTT/SRT caption checkers at /tools (AI video rendering requires a paid plan).
 [https://www.spokesx.com/](https://www.spokesx.com/)
 
+## ReMynd
+macOS app that gives your computer local photographic memory for you and your AI agents (local capture and transcription, works with any MCP agent; free plan, paid Personal and Teams plans).
+[https://remyndai.com/](https://remyndai.com/)
+
 ## ChatGPT Writer - !Chrome Extention!
 Write mail, messages with AI
 [https://chromewebstore.google.com/detail/chatgpt-writer-write-mail/pdnenlnelpdomajfejgapbdpmjkfpjkp](https://chromewebstore.google.com/detail/chatgpt-writer-write-mail/pdnenlnelpdomajfejgapbdpmjkfpjkp)
