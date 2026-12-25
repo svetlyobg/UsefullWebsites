@@ -728,6 +728,10 @@ AI spokesperson video workspace with reusable virtual actors, plus 11 free no-lo
 macOS app that gives your computer local photographic memory for you and your AI agents (local capture and transcription, works with any MCP agent; free plan, paid Personal and Teams plans).
 [https://remyndai.com/](https://remyndai.com/)
 
+## HealthVietnam
+Free browser-private medical reference with 60 clinical calculators (60/60 via MCP), 52 health quizzes across 28 specialties, a zero-auth read-only Remote MCP server (`https://healthvietnam.com/mcp`, 12 tools), 5 clinical/nutrition Agent Skills, and 134,700+ medical facilities (educational reference only, Zero-PHI).
+[https://healthvietnam.com/](https://healthvietnam.com/)
+
 ## ChatGPT Writer - !Chrome Extention!
 Write mail, messages with AI
 [https://chromewebstore.google.com/detail/chatgpt-writer-write-mail/pdnenlnelpdomajfejgapbdpmjkfpjkp](https://chromewebstore.google.com/detail/chatgpt-writer-write-mail/pdnenlnelpdomajfejgapbdpmjkfpjkp)
