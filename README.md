@@ -144,6 +144,11 @@ This site checks if a website is down for everyone or just you.
 
 [https://downforeveryoneorjustme.com/](https://downforeveryoneorjustme.com/)
 
+## Blackout Map - Bulgaria
+Websites and services by country (Bulgaria page).
+
+[https://blackoutmap.net/websites/country/bulgaria](https://blackoutmap.net/websites/country/bulgaria)
+
 ## Online QR decoder
 Decode a 1D or 2D barcode from an image on the web
 
