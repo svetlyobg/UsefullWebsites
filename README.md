@@ -183,6 +183,11 @@ Check if you have an account that has been compromised in a data breach
 
 [https://minecraftitemids.com/](https://minecraftitemids.com/)
 
+## PepeHost
+
+Minecraft server hosting (Java and Bedrock) with a Pterodactyl panel and a 7-day free test server; paid plans, code PEPEHOST10 adds 10% to every top-up.
+[https://pepehost.eu/en/](https://pepehost.eu/en/)
+
 ## Big Numbers
 
 [http://www.thealmightyguru.com/Pointless/BigNumbers.html](http://www.thealmightyguru.com/Pointless/BigNumbers.html)
